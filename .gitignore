@@ -1,0 +1,16 @@
+__pycache__/
+.agents/
+*.pyc
+*.pyo
+*.ckpt
+*.pt
+*.pth
+
+data/
+checkpoints/
+
+.hydra/
+wandb/
+
+reconstructed_result.png
+training_curve.png
